@@ -1,5 +1,5 @@
 # Background
-This is a script that helps automate the mod's compilation and written in Powershell.
+This is a Windows Powershell script that helps automate the mod's compilation. Compiling and recompiling the mod usually requires manually opening up Duck Game through Steam. [quack.ps1](https://github.com/chrischang5/Duck-Game-IGHXY-Mod/blob/main/quack.ps1) abstracts this process into a one-click action.
 
 # Functionality
 The script checks if the Duck Game process is running and starts it up if the process does not exist. If the process already exists, the process is killed and restarted.
