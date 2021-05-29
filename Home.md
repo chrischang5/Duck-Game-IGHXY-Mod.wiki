@@ -4,6 +4,7 @@ Welcome to the Duck-Game-IGHXY-Mod wiki! Here we will outline some of the backgr
 
 ## Explosives
 - [Concussive Blast](https://github.com/chrischang5/Duck-Game-IGHXY-Mod/wiki/Concussive-Blast)
+- [Ninja Smoke]()
 
 ## Guns
 
