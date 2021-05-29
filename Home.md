@@ -1,19 +1,20 @@
 Welcome to the Duck-Game-IGHXY-Mod wiki! Here we will outline some of the background, item mechanics, and features of this mod.
 
-# Explosives
+# Table of Contents
 
 
-# Guns
+## Guns
 
-# Items
+## Items
 
-# Development Tools
+## Development Tools
+- [quack.ps1](https://github.com/chrischang5/Duck-Game-IGHXY-Mod/wiki/quack.ps1)
 
-Here is a list of all the software and technologies that is used to develop the mod
+Here is a list of all the software and technologies that are used to develop the mod:
 - Duck Game
 - Steam
 - Git
-- Powershell
+- Windows Powershell
 - Visual Studio 2019
 - .NET Framework
 - ILSpy Extension to Visual Studio
