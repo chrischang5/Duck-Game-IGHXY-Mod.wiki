@@ -22,6 +22,6 @@ Each image is a link to a Youtube clip.
 The Concussive Blast's assets are a callback to the [Spring](https://duckgame.fandom.com/wiki/Springs)
 
 ### Original Concussive Blast Asset
-This asset was inspired by Pharah's colour scheme, but changed to ensure the concussive blast was more recognizable and vibrant on the screen. Additionally, colours and sounds were changed so its functionality to be more intuitive by connecting it with the springs.
+This asset was inspired by Pharah's colour scheme, but changed to ensure the concussive blast was more recognizable and vibrant in a level. Additionally, it makes the item more intuitive to use, as its shape, look, and functionality are all similar to springs.
 
 ![Concussive Blast 1](https://github.com/chrischang5/Duck-Game-IGHXY-Mod/blob/main/wiki/concussiveblast1.png)
