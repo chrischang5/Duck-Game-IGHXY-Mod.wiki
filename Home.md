@@ -3,7 +3,7 @@ Welcome to the Duck-Game-IGHXY-Mod wiki! Here we will outline some of the backgr
 # Table of Contents
 
 ## Explosives
-- [Spring Grenade](https://github.com/chrischang5/Duck-Game-IGHXY-Mod/wiki/Concussive-Blast)
+- [Spring Grenade](https://github.com/chrischang5/Duck-Game-IGHXY-Mod/wiki/Spring-Grenade)
 - [Ninja Smoke](https://github.com/chrischang5/Duck-Game-IGHXY-Mod/wiki/Ninja-Smoke)
 
 ## Guns
