@@ -18,10 +18,12 @@ Each image is a link to a Youtube clip.
 ### Spring Grenade + Angle Shot Combo
 [![Spring Grenade + Angle Shot Combo](https://img.youtube.com/vi/m0PXCLjXUkE/0.jpg)](https://www.youtube.com/watch?v=m0PXCLjXUkE)
 
+## In-Game Example
+[![Spring Grenade Demo](https://img.youtube.com/vi/Xvx5IBiB-Go/0.jpg)](https://www.youtube.com/watch?v=Xvx5IBiB-Go)
 ## Trivia
 The Spring Grenade's assets and name are a callback to the [Spring](https://duckgame.fandom.com/wiki/Springs)
 
 ### Original Spring Grenade Assets
-This asset was inspired by Pharah's colour scheme, but changed to ensure the spring grenade was more recognizable and vibrant in a level. Additionally, it makes the item more intuitive to use, as its shape, look, and functionality are all similar to springs.
+This asset was inspired by Pharah's colour scheme but changed to ensure the spring grenade was more recognizable and vibrant in levels. Additionally, it makes the item more intuitive to use, as its shape, look, and functionality are all similar to Duck Game springs.
 
 ![Spring Grenade 1](https://github.com/chrischang5/Duck-Game-IGHXY-Mod/blob/main/wiki/concussiveblast1.png)
