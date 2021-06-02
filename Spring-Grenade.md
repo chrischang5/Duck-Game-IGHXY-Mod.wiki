@@ -4,7 +4,7 @@
 This item draws inspiration from the Overwatch character [Pharah](https://overwatch.fandom.com/wiki/Pharah). Pharah has a concussive blast "projectile that deals incredible knockback, but no damage". This can be used to displace enemy ducks, help you reposition, or help you take the high ground!
 
 ## Functionality
-The concussive blast applies knockback to all nearby items in a certain radius. This includes nearby objects and ducks. The explosion timer is the same as the normal grenade. As expected, doors, ceilings, and floors will block the knockback effect.
+The concussive blast applies knockback to all nearby Ducks in a certain radius. This includes nearby objects and ducks. The explosion timer is the same as the normal grenade. As expected, doors, ceilings, and floors will block the knockback effect.
 
 ## Demos
 Each image is a link to a Youtube clip.
